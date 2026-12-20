@@ -1,0 +1,6 @@
+{
+  "name": "أطلس الدول والقيادة",
+  "description": "موسوعة تفاعلية شاملة ودقيقة ومعمّقة تغطي جميع دول العالم ورؤساء الدول والحكومات وأنظمة الحكم والدساتير بمعلومات محدثة وموثقة بالمصادر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
